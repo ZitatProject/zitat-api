@@ -1,0 +1,17 @@
+admin:
+  auth_key: "1145141919810"  # 管理接口密钥
+  max_qps: 1145 # 每秒最大并发
+  enable_stats: true    # 是否启用状态记录
+  enable_admin: true    # 启用管理接口
+  allowed_ips:  # 允许访问管理接口的IP列表
+    - "127.0.0.1"
+    - "114.51.41.91"
+
+database:    # 数据库连接信息
+  host: "localhost"
+  port: 3306
+  user: ""
+  password: ""
+  db: ""
+  charset: "utf8mb4"
+  connect_timeout: 10
